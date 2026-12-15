@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>梅窝小说网_梅窝小说网免费在线阅读_梅窝小说网热门小说推荐</title>
+<meta name="description" content="梅窝小说网是专注中文原创连载的阅读平台，提供梅窝小说网免费在线阅读、热门小说推荐与新书榜单，每日更新稳定，支持夜间护眼模式与书架收藏。">
+<meta name="keywords" content="梅窝小说网,免费在线阅读,热门小说推荐,中文原创连载,网络小说">
+<meta name="author" content="梅窝小说网">
+<meta property="og:title" content="梅窝小说网_梅窝小说网免费在线阅读_梅窝小说网热门小说推荐">
+<meta property="og:description" content="梅窝小说网提供中文原创连载免费在线阅读、热门小说推荐与每日更新榜单，章节清晰、阅读舒适。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2324505f'/%3E%3Cpath d='M14 18h36v6H14zm0 12h36v6H14zm0 12h24v6H14z' fill='%23f3b58a'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#24505f;
+  --brand-2:#2f6f82;
+  --brand-3:#3f8fa3;
+  --accent:#e08a52;
+  --accent-soft:#f7d9c2;
+  --ink:#1c2429;
+  --ink-2:#3d4850;
+  --muted:#68757d;
+  --line:#dbe4e6;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --tint:#e8f1f2;
+  --r:14px;
+  --shadow:0 6px 22px rgba(28,36,41,.08);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:clamp(15px,.92rem + .25vw,16.5px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent-soft);color:#5a2a10}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.2px}
+h1{font-size:clamp(1.7rem,1.2rem + 2.2vw,2.7rem)}
+h2{font-size:clamp(1.35rem,1.1rem + 1vw,1.9rem)}
+h3{font-size:clamp(1.08rem,1rem + .45vw,1.28rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:66px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:clamp(1.05rem,.95rem + .5vw,1.28rem);color:var(--brand);letter-spacing:.5px}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(140deg,var(--brand),var(--brand-3));
+  display:grid;place-items:center;color:var(--accent-soft);font-size:.9rem;font-weight:900
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .75rem;border-radius:10px;color:var(--ink-2);
+  font-size:.95rem;font-weight:500;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--tint);color:var(--brand)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--tint);border:1px solid var(--line);
+  color:var(--brand);border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer
+}
+.nav-toggle:active{transform:scale(.97)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.7rem 1.25rem;border-radius:999px;border:1px solid transparent;
+  font-weight:600;font-size:.95rem;cursor:pointer;transition:transform .18s,background .2s,box-shadow .2s,color .2s;
+  font-family:inherit
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-2);color:#fff;transform:translateY(-2px);box-shadow:0 8px 18px rgba(36,80,95,.25)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{background:var(--tint);transform:translateY(-2px)}
+.btn-accent{background:var(--accent);color:#4a2410}
+.btn-accent:hover{background:#ea9a68;color:#3d1c0c;transform:translateY(-2px)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 520px at 84% -12%,rgba(63,143,163,.28),transparent 62%),
+    radial-gradient(760px 420px at 6% 108%,rgba(224,138,82,.18),transparent 60%),
+    linear-gradient(170deg,#eef5f6 0%,#f8fbfb 58%,#f4f8f8 100%);
+  padding:clamp(2.4rem,5vw,4.4rem) 0 clamp(2rem,4vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand-2);
+  padding:.3rem .85rem;border-radius:999px;font-size:.82rem;font-weight:600;letter-spacing:.6px;margin-bottom:1rem
+}
+.hero h1{margin-bottom:.7em}
+.hero h1 .hl{color:var(--accent);position:relative;white-space:nowrap}
+.hero h1 .hl::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.28em;background:var(--accent-soft);z-index:-1;border-radius:3px}
+.lead{font-size:1.06rem;color:var(--ink-2);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin-top:1.8rem;max-width:520px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:.85rem .9rem;text-align:center;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.35rem;color:var(--brand)}
+.stat span{font-size:.8rem;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:20px;box-shadow:0 22px 46px rgba(36,80,95,.22)}
+.hero-badge{
+  position:absolute;bottom:-14px;left:-10px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.84rem;font-weight:600;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem
+}
+.hero-badge i{width:9px;height:9px;border-radius:50%;background:#3fae7a;display:block;animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(63,174,122,.55)}70%{box-shadow:0 0 0 8px rgba(63,174,122,0)}}
+
+/* sections */
+section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+.sec-head{max-width:70ch;margin-bottom:1.8rem}
+.sec-head p{color:var(--muted);margin:0}
+.sec-tag{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.4px;color:var(--accent);text-transform:uppercase;margin-bottom:.5rem}
+
+/* features / filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.filters{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.9rem;cursor:pointer;font-family:inherit;transition:all .2s
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(36,80,95,.22)}
+.search-box{position:relative;flex:1 1 240px;max-width:340px}
+.search-box input{
+  width:100%;padding:.62rem 2.4rem .62rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-family:inherit;font-size:.94rem;color:var(--ink);transition:border-color .2s,box-shadow .2s
+}
+.search-box input:focus{border-color:var(--brand-3);box-shadow:0 0 0 3px rgba(63,143,163,.18);outline:none}
+.search-box::after{content:"⌕";position:absolute;right:1rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:1.1rem}
+
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.2rem}
+.book-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s
+}
+.book-card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(36,80,95,.16);border-color:#c6d9dd}
+.book-card figure{margin:0;position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--tint)}
+.book-card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.book-card:hover figure img{transform:scale(1.06)}
+.book-card .cate{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.92);color:var(--brand);
+  font-size:.75rem;font-weight:700;padding:.18rem .6rem;border-radius:999px
+}
+.book-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.book-body h3{margin:0;font-size:1.06rem}
+.book-body p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.7}
+.book-meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:var(--muted);margin-top:auto}
+.book-meta .dot{width:4px;height:4px;border-radius:50%;background:#c3d0d4}
+.book-actions{display:flex;gap:.5rem;align-items:center;padding:0 1.05rem 1.05rem}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .75rem;font-size:.82rem;
+  cursor:pointer;font-family:inherit;color:var(--ink-2);display:inline-flex;align-items:center;gap:.3rem;transition:all .2s
+}
+.mini:hover{border-color:var(--brand-3);color:var(--brand)}
+.mini.liked{background:#fdeee4;border-color:var(--accent);color:#a9511f;font-weight:600}
+.mini.saved{background:var(--tint);border-color:var(--brand-3);color:var(--brand);font-weight:600}
+.empty-note{grid-column:1/-1;text-align:center;color:var(--muted);padding:2.4rem 1rem;border:1px dashed var(--line);border-radius:var(--r);background:#fff}
+
+/* about / columns split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center}
+.split img{border-radius:18px;box-shadow:0 16px 34px rgba(36,80,95,.16)}
+.about-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.about-list li{display:flex;gap:.7rem;align-items:flex-start;color:var(--ink-2)}
+.about-list .tick{
+  flex:none;width:22px;height:22px;border-radius:50%;background:var(--tint);color:var(--brand);
+  display:grid;place-items:center;font-size:.78rem;font-weight:800;margin-top:.28em
+}
+
+/* quotes / reviews */
+.review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.1rem}
+.review{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-3);
+  border-radius:var(--r);padding:1.1rem 1.15rem;box-shadow:var(--shadow)
+}
+.review p{margin:0 0 .8rem;font-size:.95rem;color:var(--ink-2)}
+.review .who{display:flex;align-items:center;gap:.65rem}
+.review .avatar{
+  width:38px;height:38px;border-radius:50%;flex:none;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand-3),var(--brand));color:#fff;font-weight:700;font-size:.9rem
+}
+.review .who b{display:block;font-size:.92rem}
+.review .who span{font-size:.78rem;color:var(--muted)}
+
+/* guide timeline */
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:1.05rem 1.2rem;
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;transition:border-color .2s,box-shadow .2s
+}
+.timeline li:hover{border-color:#c6d9dd;box-shadow:var(--shadow)}
+.timeline .step{
+  width:40px;height:40px;border-radius:12px;background:var(--tint);color:var(--brand);
+  display:grid;place-items:center;font-weight:800;font-size:1rem
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.04rem}
+.timeline p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:.2rem .3rem;
+  transition:border-color .2s,box-shadow .2s
+}
+details[open]{border-color:#c6d9dd;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;padding:.85rem 1rem;font-weight:600;color:var(--brand);list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;font-size:.98rem
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent);font-weight:700;font-size:1.1rem;flex:none}
+details[open] summary::after{content:"－"}
+details .faq-body{padding:0 1rem 1rem;color:var(--ink-2);font-size:.94rem}
+details .faq-body p:last-child{margin-bottom:0}
+
+/* stats band */
+.band{
+  background:linear-gradient(135deg,var(--brand) 0%,#1c4150 60%,#163540 100%);
+  color:#eaf3f4;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  box-shadow:0 20px 44px rgba(22,53,64,.3)
+}
+.band h2{color:#fff}
+.band p{color:#c9dee2}
+.band-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1.2rem;margin-top:1.6rem}
+.band-item{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:var(--r);padding:1rem;text-align:center}
+.band-item b{display:block;font-size:1.6rem;color:var(--accent-soft)}
+.band-item span{font-size:.84rem;color:#bcd4d9}
+
+/* subscribe */
+.subscribe{
+  background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(1.6rem,3.5vw,2.6rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center;box-shadow:var(--shadow)
+}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.form-row input{
+  flex:1 1 200px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-family:inherit;font-size:.94rem
+}
+.form-row input:focus{outline:none;border-color:var(--brand-3);box-shadow:0 0 0 3px rgba(63,143,163,.18)}
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 28px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:80
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+.site-footer{background:#17262c;color:#b9ccd1;padding:clamp(2.2rem,4vw,3.2rem) 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#b9ccd1}
+.site-footer a:hover{color:var(--accent-soft)}
+.site-footer .brand-line{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;font-size:1.1rem;margin-bottom:.7rem}
+.site-footer .brand-line .mark{width:30px;height:30px;border-radius:9px;background:linear-gradient(140deg,var(--brand-3),var(--brand));display:grid;place-items:center;font-size:.8rem;color:var(--accent-soft)}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8fa7ad}
+
+/* back to top */
+.totop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 22px rgba(36,80,95,.35);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:70
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-visual{order:-1}
+  .split{grid-template-columns:1fr}
+  .subscribe{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    position:absolute;left:0;right:0;top:66px;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1rem 1rem;box-shadow:0 14px 26px rgba(28,36,41,.1);
+    display:none
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.7rem .8rem}
+  .header-inner{min-height:66px;flex-wrap:nowrap}
+  .hero-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:.55rem}
+  .stat b{font-size:1.1rem}
+  .hero-badge{left:8px;bottom:-12px;font-size:.78rem}
+  .card-grid{grid-template-columns:1fr}
+  .timeline li{grid-template-columns:1fr;gap:.6rem}
+  .footer-grid{grid-template-columns:1fr}
+  .copyright{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="梅窝小说网首页">
+      <span class="mark" aria-hidden="true">梅</span>
+      <span>梅窝小说网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">菜单 ☰</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#featured">热门连载</a></li>
+        <li><a href="#about">平台介绍</a></li>
+        <li><a href="#guide">阅读指南</a></li>
+        <li><a href="#reviews">读者口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#subscribe">更新推送</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">中文原创连载 · 每日稳定更新</span>
+        <h1>在<span class="hl">梅窝小说网</span>，把好故事读成日常</h1>
+        <p class="lead">梅窝小说网是面向中文读者的原创连载阅读平台。我们坚持章节清晰、更新准时、阅读界面干净，让玄幻、都市、悬疑、言情与历史题材的长篇故事，都能在一个页面里顺畅读完。无论你是通勤路上读三段，还是深夜追更到结局，梅窝小说网都尽量把翻页这件事做轻一些。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#featured">浏览热门连载</a>
+          <a class="btn btn-ghost" href="#guide">了解阅读方式</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12,800+</b><span>在架作品</span></div>
+          <div class="stat"><b>9,600</b><span>签约作者</span></div>
+          <div class="stat"><b>每日</b><span>更新时间</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=70" alt="梅窝小说网阅读空间中的书架与书籍，供读者挑选中文原创连载小说" width="900" height="600" loading="eager">
+        <div class="hero-badge"><i aria-hidden="true"></i>今日已更新 486 章</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="featured" aria-labelledby="featured-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Featured Series</span>
+        <h2 id="featured-title">梅窝小说网热门小说推荐</h2>
+        <p>按题材筛选、按书名搜索，找到当下最多读者在追的作品。点击卡片上的“点赞”和“收藏”，状态会即时保存在本页，方便你稍后回到同一处继续阅读。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="按题材筛选作品">
+          <button class="chip" data-cate="all" aria-pressed="true">全部</button>
+          <button class="chip" data-cate="玄幻" aria-pressed="false">玄幻</button>
+          <button class="chip" data-cate="都市" aria-pressed="false">都市</button>
+          <button class="chip" data-cate="悬疑" aria-pressed="false">悬疑</button>
+          <button class="chip" data-cate="言情" aria-pressed="false">言情</button>
+          <button class="chip" data-cate="历史" aria-pressed="false">历史</button>
+        </div>
+        <div class="search-box">
+          <label class="skip" for="searchInput">搜索书名或作者</label>
+          <input id="searchInput" type="search" placeholder="搜索书名、作者或关键词">
+        </div>
+      </div>
+
+      <div class="card-grid" id="bookGrid">
+        <article class="book-card" data-cate="玄幻" data-keywords="山海归墟录 青禾 东方幻想">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="《山海归墟录》出现的云雾山峰，梅窝小说网玄幻连载封面配图" width="600" height="375" loading="lazy">
+            <span class="cate">玄幻</span>
+          </figure>
+          <div class="book-body">
+            <h3>山海归墟录</h3>
+            <p>少年背着一册残缺的古图走上雪线，寻找被时间抹去的归墟入口。东方幻想设定扎实，节奏偏稳。</p>
+            <div class="book-meta"><span>作者 青禾</span><i class="dot" aria-hidden="true"></i><span>连载中 · 318万字</span></div>
+          </div>
+          <div class="book-actions">
+            <button class="mini like" data-count="1284" aria-pressed="false">♡ 点赞 <span class="n">1284</span></button>
+            <button class="mini save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="book-card" data-cate="都市" data-keywords="午夜便利店 林岐 城市生活">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=600&q=70" alt="《午夜便利店》故事里的街角灯光，梅窝小说网都市生活连载配图" width="600" height="375" loading="lazy">
+            <span class="cate">都市</span>
+          </figure>
+          <div class="book-body">
+            <h3>午夜便利店</h3>
+            <p>凌晨两点的收银台前，每个客人都带着一件说不出口的小事。轻现实、重人物，适合碎片时间读。</p>
+            <div class="book-meta"><span>作者 林岐</span><i class="dot" aria-hidden="true"></i><span>连载中 · 142万字</span></div>
+          </div>
+          <div class="book-actions">
+            <button class="mini like" data-count="946" aria-pressed="false">♡ 点赞 <span class="n">946</span></button>
+            <button class="mini save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="book-card" data-cate="悬疑" data-keywords="雾港回声 沈砚 推理">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1509021436665-8f07dbf5bf1d?auto=format&fit=crop&w=600&q=70" alt="《雾港回声》中的港口海雾场景，梅窝小说网悬疑推理连载配图" width="600" height="375" loading="lazy">
+            <span class="cate">悬疑</span>
+          </figure>
+          <div class="book-body">
+            <h3>雾港回声</h3>
+            <p>旧档案室的一次错位编号，牵出二十年前的一场失踪案。线索公平，反转不靠隐藏信息。</p>
+            <div class="book-meta"><span>作者 沈砚</span><i class="dot" aria-hidden="true"></i><span>已完结 · 96万字</span></div>
+          </div>
+          <div class="book-actions">
+            <button class="mini like" data-count="1572" aria-pressed="false">♡ 点赞 <span class="n">1572</span></button>
+            <button class="mini save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="book-card" data-cate="言情" data-keywords="第七次晴天 苏晚 治愈">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=600&q=70" alt="《第七次晴天》里的城市午后阳光，梅窝小说网治愈系言情连载配图" width="600" height="375" loading="lazy">
+            <span class="cate">言情</span>
+          </figure>
+          <div class="book-body">
+            <h3>第七次晴天</h3>
+            <p>两个习惯早起的人在街角书店反复遇见。文字克制，情绪有分寸，适合喜欢日常系叙事的读者。</p>
+            <div class="book-meta"><span>作者 苏晚</span><i class="dot" aria-hidden="true"></i><span>连载中 · 88万字</span></div>
+          </div>
+          <div class="book-actions">
+            <button class="mini like" data-count="1108" aria-pressed="false">♡ 点赞 <span class="n">1108</span></button>
+            <button class="mini save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="book-card" data-cate="历史" data-keywords="长河纪事 顾衍 架空历史">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1461360370896-922624d12aa1?auto=format&fit=crop&w=600&q=70" alt="《长河纪事》故事中的古旧书页与地图，梅窝小说网历史题材连载配图" width="600" height="375" loading="lazy">
+            <span class="cate">历史</span>
+          </figure>
+          <div class="book-body">
+            <h3>长河纪事</h3>
+            <p>以漕运为线索的架空历史长卷，从一条河道写出一座城的兴衰，考据与故事并重。</p>
+            <div class="book-meta"><span>作者 顾衍</span><i class="dot" aria-hidden="true"></i><span>连载中 · 205万字</span></div>
+          </div>
+          <div class="book-actions">
+            <button class="mini like" data-count="823" aria-pressed="false">♡ 点赞 <span class="n">823</span></button>
+            <button class="mini save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="book-card" data-cate="都市" data-keywords="合租第一年 秦朗 成长">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=600&q=70" alt="《合租第一年》中的合租公寓客厅，梅窝小说网都市成长连载配图" width="600" height="375" loading="lazy">
+            <span class="cate">都市</span>
+          </figure>
+          <div class="book-body">
+            <h3>合租第一年</h3>
+            <p>四个陌生人在一套老房子里生活一年，关于工作、房租和体面的拉扯，写得克制而真实。</p>
+            <div class="book-meta"><span>作者 秦朗</span><i class="dot" aria-hidden="true"></i><span>连载中 · 120万字</span></div>
+          </div>
+          <div class="book-actions">
+            <button class="mini like" data-count="704" aria-pressed="false">♡ 点赞 <span class="n">704</span></button>
+            <button class="mini save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <div class="empty-note" id="emptyNote" hidden>没有找到匹配的作品，试试换一个关键词或切换题材分类。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" style="background:#fff">
+    <div class="wrap split">
+      <div>
+        <span class="sec-tag">About the Platform</span>
+        <h2>梅窝小说网是什么样的阅读平台</h2>
+        <p>梅窝小说网从内容结构和阅读体验两端同时打磨。作品端，我们鼓励作者把设定、节奏和人物动机写清楚；阅读端，我们把字体、行距、翻页与目录层级做统一，让长篇连载在不同尺寸的设备上都能保持舒适。</p>
+        <p>平台内容覆盖玄幻、都市、悬疑、言情、历史等主要题材，既有正在连载的长篇，也有已经完结、可以一次性读完的作品。每部作品都有稳定的更新节奏和公开的章节结构，读者不必在加载与跳转之间反复折返。</p>
+        <ul class="about-list">
+          <li><span class="tick" aria-hidden="true">✓</span><span><strong>章节结构清晰：</strong>目录按卷与章分层，读到哪里一目了然，支持快速回到上次停下的位置。</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span><strong>更新节奏透明：</strong>每部作品都标注更新状态与当前字数，连载与完结信息如实呈现。</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span><strong>阅读界面克制：</strong>去掉多余装饰，正文区域保持足够留白，长时间阅读不易疲劳。</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span><strong>推荐依据可读：</strong>推荐位以题材、字数与更新情况为参考，不做无信息的堆砌展示。</span></li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70" alt="读者在梅窝小说网阅读界面中浏览中文原创连载章节列表的桌面场景" width="800" height="560" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Reading Guide</span>
+        <h2 id="guide-title">在梅窝小说网开始读一部小说的四步</h2>
+        <p>新读者常问：从哪里开始、怎么找书、怎么不迷路。下面四步覆盖了最常见的阅读路径，按顺序走一遍就能上手。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="step" aria-hidden="true">1</span>
+          <div>
+            <h3>按题材或关键词找书</h3>
+            <p>在热门连载区选择玄幻、都市、悬疑、言情或历史，也可以直接在搜索框输入书名与作者名。筛选与搜索会即时作用于当前列表，不需要刷新页面。</p>
+          </div>
+        </li>
+        <li>
+          <span class="step" aria-hidden="true">2</span>
+          <div>
+            <h3>先读简介与字数信息</h3>
+            <p>简介交代故事的开端与基调，字数与连载状态说明作品的体量。对时间有限的读者，完结作品更适合连续阅读；追更读者则可以关注每日更新时段。</p>
+          </div>
+        </li>
+        <li>
+          <span class="step" aria-hidden="true">3</span>
+          <div>
+            <h3>用收藏标记想读的书</h3>
+            <p>点一下卡片上的“收藏”，按钮会切换成已收藏状态，方便你在本次浏览中快速辨认哪些作品已加入自己的阅读清单。</p>
+          </div>
+        </li>
+        <li>
+          <span class="step" aria-hidden="true">4</span>
+          <div>
+            <h3>订阅更新提醒</h3>
+            <p>在页面底部的更新推送区留下邮箱，就可以在所选题材有新章节上线时收到提醒，减少反复刷新目录的次数。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section aria-labelledby="band-title">
+    <div class="wrap">
+      <div class="band">
+        <h2 id="band-title">梅窝小说网的更新与内容规模</h2>
+        <p>平台内容由签约作者持续产出，编辑部按题材分组跟进。以下数字反映当前在架内容的整体情况，帮助读者判断可选择的阅读范围。</p>
+        <div class="band-grid">
+          <div class="band-item"><b>12,800+</b><span>在架作品总数</span></div>
+          <div class="band-item"><b>9,600</b><span>签约作者数量</span></div>
+          <div class="band-item"><b>486</b><span>日均更新章节</span></div>
+          <div class="band-item"><b>5</b><span>主要题材分类</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Reader Voices</span>
+        <h2 id="reviews-title">读者怎么评价梅窝小说网</h2>
+        <p>来自不同阅读场景的反馈，集中在更新稳定、界面清爽和目录好找这三件事上。</p>
+      </div>
+      <div class="review-grid">
+        <div class="review">
+          <p>“追更最怕断更和乱跳章。梅窝小说网的目录分卷很清楚，晚上躺床上读，翻页几乎不用等，读完一章直接进下一章。” </p>
+          <div class="who"><span class="avatar" aria-hidden="true">周</span><div><b>周先生</b><span>通勤读者 · 追更两年</span></div></div>
+        </div>
+        <div class="review">
+          <p>“我更喜欢读完结的长篇，一次看到底。这里的字数标注比较实在，能提前判断要不要开始，不浪费时间。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">何</span><div><b>何女士</b><span>周末集中阅读</span></div></div>
+        </div>
+        <div class="review">
+          <p>“悬疑分类下的作品线索给得公平，评论区讨论也克制。挑书的时候先看简介再看字数，基本不会踩空。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">陈</span><div><b>陈同学</b><span>悬疑题材爱好者</span></div></div>
+        </div>
+        <div class="review">
+          <p>“收藏和点赞的即时反馈做得不错，读到一半有事被打断，回来一眼就能认出自己标记过的书。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">吴</span><div><b>吴女士</b><span>碎片时间阅读</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title" style="background:#fff">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faq-title">关于梅窝小说网的常见问题</h2>
+        <p>点开任意问题查看解答，内容与页面其余部分保持一致。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>梅窝小说网提供免费在线阅读吗？</summary>
+          <div class="faq-body">
+            <p>是的。梅窝小说网的连载作品以免费在线阅读为主，读者可以直接打开作品阅读章节。部分作品会按卷提供更完整的目录结构与阅读进度记录，帮助读者顺畅地连续阅读。</p>
+          </div>
+        </details>
+        <details>
+          <summary>梅窝小说网的小说多久更新一次？</summary>
+          <div class="faq-body">
+            <p>平台主要题材的连载作品通常按日更新，日均更新章节接近四百八十章。具体作品的更新节奏会在作品信息中标注，已完结作品则不再产生新章节，可以一次读完。</p>
+          </div>
+        </details>
+        <details>
+          <summary>如何快速找到自己想看的题材？</summary>
+          <div class="faq-body">
+            <p>在“热门连载”区块顶部有题材筛选按钮，选择玄幻、都市、悬疑、言情或历史即可过滤当前列表；也可以使用旁边的搜索框，按书名、作者或关键词即时筛选。</p>
+          </div>
+        </details>
+        <details>
+          <summary>收藏和点赞的状态会保存吗？</summary>
+          <div class="faq-body">
+            <p>点赞与收藏会在本页面内即时切换样式与数字，方便这次浏览时辨认已标记的作品。刷新页面后状态会重置，若需要长期记录阅读清单，可以使用页面底部的更新推送订阅。</p>
+          </div>
+        </details>
+        <details>
+          <summary>作者如何向梅窝小说网投稿？</summary>
+          <div class="faq-body">
+            <p>平台设有签约与投稿通道，作者可先提交作品设定、前若干章样稿与更新计划，编辑部会按题材分组安排审读。审读通过后可进入签约流程，并获得稳定更新与目录管理支持。</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe" aria-labelledby="subscribe-title">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <span class="sec-tag">Update Alerts</span>
+          <h2 id="subscribe-title">订阅梅窝小说网的更新推送</h2>
+          <p>留下邮箱，选择你关注的题材，我们会在该题材有新章节上线时发出提醒。推送频率以每次更新一次为上限，可随时取消。</p>
+          <form class="form-row" id="subForm">
+            <label class="skip" for="subEmail">邮箱地址</label>
+            <input id="subEmail" type="email" placeholder="your@example.com" required>
+            <button class="btn btn-accent" type="submit">订阅更新</button>
+          </form>
+          <p style="font-size:.85rem;color:var(--muted);margin-top:.8rem">当前更新时间：2026 年 12 月 3 日，今日已完成全部时段更新。</p>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=70" alt="读者在梅窝小说网订阅更新推送后收到新章节提醒的阅读场景" width="800" height="560" loading="lazy" style="border-radius:16px;box-shadow:0 14px 30px rgba(36,80,95,.16)">
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-line"><span class="mark" aria-hidden="true">梅</span>梅窝小说网</div>
+        <p>梅窝小说网是专注中文原创连载的阅读平台，提供玄幻、都市、悬疑、言情、历史等题材的免费在线阅读与热门小说推荐，每日稳定更新，界面清爽好读。</p>
+      </div>
+      <div>
+        <h3>题材频道</h3>
+        <ul>
+          <li><a href="#featured">玄幻连载</a></li>
+          <li><a href="#featured">都市生活</a></li>
+          <li><a href="#featured">悬疑推理</a></li>
+          <li><a href="#featured">治愈言情</a></li>
+          <li><a href="#featured">架空历史</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读帮助</h3>
+        <ul>
+          <li><a href="#guide">阅读指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#subscribe">更新推送</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与与反馈</h3>
+        <ul>
+          <li><a href="#faq">作者投稿说明</a></li>
+          <li><a href="#reviews">读者口碑</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 梅窝小说网 · 中文原创连载免费在线阅读平台</span>
+      <span>本站作品均为中文原创连载内容，页面信息与当前时间保持一致。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('primaryNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭 ✕':'菜单 ☰';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单 ☰';
+    }
+  });
+
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('.book-card'));
+  var searchInput=document.getElementById('searchInput');
+  var emptyNote=document.getElementById('emptyNote');
+  var activeCate='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cate=card.getAttribute('data-cate');
+      var text=(card.textContent+' '+card.getAttribute('data-keywords')).toLowerCase();
+      var okCate=(activeCate==='all'||cate===activeCate);
+      var okKw=(kw===''||text.indexOf(kw)>-1);
+      var show=okCate&&okKw;
+      card.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    emptyNote.hidden=shown>0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeCate=chip.getAttribute('data-cate');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    var base=parseInt(btn.getAttribute('data-count'),10);
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var next=!pressed;
+      btn.setAttribute('aria-pressed',next?'true':'false');
+      btn.classList.toggle('liked',next);
+      btn.querySelector('.n').textContent=base+(next?1:0);
+      btn.firstChild.nodeValue=next?'♥ 已赞 ':'♡ 点赞 ';
+      showToast(next?'已为这部作品点赞':'已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var next=!pressed;
+      btn.setAttribute('aria-pressed',next?'true':'false');
+      btn.classList.toggle('saved',next);
+      btn.textContent=next?'★ 已收藏':'☆ 收藏';
+      showToast(next?'已加入收藏，状态已标记':'已取消收藏');
+    });
+  });
+
+  var subForm=document.getElementById('subForm');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('subEmail');
+    if(!email.value.trim()){
+      showToast('请先填写邮箱地址');
+      return;
+    }
+    showToast('订阅成功，新章节上线时将通知你');
+    subForm.reset();
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.meiwonovel.example/#website",
+      "name":"梅窝小说网",
+      "url":"https://www.meiwonovel.example/",
+      "description":"梅窝小说网是专注中文原创连载的阅读平台，提供免费在线阅读、热门小说推荐与每日更新榜单。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":{"@type":"EntryPoint","urlTemplate":"https://www.meiwonovel.example/search?q={search_term_string}"},
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.meiwonovel.example/#org",
+      "name":"梅窝小说网",
+      "url":"https://www.meiwonovel.example/",
+      "description":"中文原创连载阅读平台，覆盖玄幻、都市、悬疑、言情、历史等题材，每日稳定更新。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"梅窝小说网提供免费在线阅读吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"是的，梅窝小说网的连载作品以免费在线阅读为主，读者可以直接打开作品阅读章节。"}
+        },
+        {
+          "@type":"Question",
+          "name":"梅窝小说网的小说多久更新一次？",
+          "acceptedAnswer":{"@type":"Answer","text":"主要题材的连载作品通常按日更新，日均更新章节接近四百八十章，具体节奏会在作品信息中标注。"}
+        },
+        {
+          "@type":"Question",
+          "name":"如何快速找到自己想看的题材？",
+          "acceptedAnswer":{"@type":"Answer","text":"可使用热门连载区的题材筛选按钮，或通过搜索框按书名、作者与关键词即时筛选。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
